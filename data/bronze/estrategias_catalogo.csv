@@ -1,0 +1,48 @@
+id,nombre,autor,mercados,datos_necesarios,grupo,prioridad,estado,url,notas
+S01,Institutional Order Flow & Iceberg,Scott Pulcini,futures,order_flow_l2,B,baja,pendiente,https://www.tradezella.com/strategies/institutional-order-flow-iceberg-trading-strategy,Necesita icebergs y flujo de opciones
+S02,Multiple Edge Trading System,Jlaw,stocks,ohlc+catalizadores,C,descartada,pendiente,https://www.tradezella.com/strategies/multiple-edge-trading-system,Solo acciones
+S03,Super Stock Momentum,Connor Bates,stocks,ohlc+catalizadores,C,descartada,pendiente,https://www.tradezella.com/strategies/super-stock-momentum-trading-strategy,Solo acciones
+S04,Fair Pricing Theory,JJ Simon,futures,ohlc_intradia+calendario_noticias,A,media,pendiente,https://www.tradezella.com/strategies/fair-pricing-theory-strategy,NQ; definir 'displacement' y 'BOS' con reglas
+S05,NQ Liquidity Sweep & Reversal Scalping,Candace Lau,futures,ohlc_intradia,A,media,pendiente,https://www.tradezella.com/strategies/nq-liquidity-sweep-reversal-scalping-strategy,NQ; IFVG + barrido; RR minimo 1:2
+S06,Price Cycle Continuation & Failed Base,Clement Ang,stocks,ohlc_diario,C,descartada,pendiente,https://www.tradezella.com/strategies/price-cycle-continuation-failed-base-strategy,Solo acciones
+S07,Trading First Principles Framework,Pavel,crypto|futures|options|stocks|forex,n/a,C,descartada,pendiente,https://www.tradezella.com/strategies/trading-first-principles-framework,"Marco conceptual, no reglas concretas"
+S08,Price Action Strategy,Gala Trades,options,ohlc+opciones,C,descartada,pendiente,https://www.tradezella.com/strategies/price-action-strategy,Solo opciones
+S09,Momentum Model Performance Development,Jeff Holden,stocks|futures,n/a,C,descartada,pendiente,https://www.tradezella.com/strategies/momentum-model-performance-development,"Marco de mejora personal, no estrategia"
+S10,Liquidity Inversion Model,Dhesi,futures|forex,ohlc_intradia,A,media,pendiente,https://www.tradezella.com/strategies/liquidity-inversion-model,FVG + inversion; multi-timeframe
+S11,Small-Cap Short Strategy,Steven Dux,stocks|futures,ohlc+float+volumen,C,descartada,pendiente,https://www.tradezella.com/strategies/small-cap-short-strategy,Enfocada en acciones small-cap
+S12,Stage Analysis Strategy,Ted Zhang,forex|crypto|stocks|futures,ohlc_semanal,A,media,pendiente,https://www.tradezella.com/strategies/stage-analysis,"Medias de 10/20/30/40 semanas: muy codificable, pero swing lento"
+S13,Nasdaq ICT and Order Flow Scalping,Abraham Perez,futures,order_flow_l2,B,baja,pendiente,https://www.tradezella.com/strategies/nasdaq-ict-and-order-flow-scalping-strategy,Usa Bookmap
+S14,Order Flow Strategy,Trader Yush,futures,order_flow_l2,B,baja,pendiente,https://www.tradezella.com/strategies/order-flow-strategy,Absorcion y delta
+S15,80/20 Nasdaq Strategy,Okala,futures,ohlc_intradia,A,alta,pendiente,https://www.tradezella.com/strategies/80-20-nasdaq-strategy,Niveles fijos terminados en 20 y 80: la mas facil de codificar
+S16,Auction Market Theory Strategy,Andrea Cimitan,futures,order_flow_l2+volume_profile,B,baja,pendiente,https://www.tradezella.com/strategies/auction-market-theory-strategy,Confirmacion con order flow
+S17,Measured Move Trend Strategy,Marci Silfrain,futures|crypto|stocks,ohlc_intradia,A,media,pendiente,https://www.tradezella.com/strategies/measured-move-trend-strategy,Bandas de Bollinger + movimiento medido
+S18,Parabolic Short Strategy,Marios Stamatoudis,stocks,ohlc_diario,C,descartada,pendiente,https://www.tradezella.com/strategies/parabolic-short-strategy,Solo acciones
+S19,Mean Reversion Strategy,Lance Breitstein,stocks,ohlc_intradia,C,descartada,pendiente,https://www.tradezella.com/strategies/mean-reversion-strategy,Solo acciones
+S20,The Vix Futures Strategy,Dylan O'Neil,futures,ohlc_intradia(VIX+ES+NQ),A,media,pendiente,https://www.tradezella.com/strategies/the-vix-futures-strategy,Requiere tres series sincronizadas
+S21,First Red Day,Kyle Williams,stocks,ohlc_diario,C,descartada,pendiente,https://www.tradezella.com/strategies/first-red-day-2,Solo acciones small-cap
+S22,Futures Trading Strategy,Anthony Crudele,futures,ohlc_diario,A,media,pendiente,https://www.tradezella.com/strategies/futures-trading-strategy,Swing con Bollinger; regimen de mercado
+S23,Volume Profile Strategy,Forrest Knight,options|futures,volume_profile,B,baja,pendiente,https://www.tradezella.com/strategies/volume-profile-strategy,Se podria aproximar con volumen de 1 min
+S24,Episode Pivot Strategy,Pradeep Bonde,stocks,ohlc+catalizadores,C,descartada,pendiente,https://www.tradezella.com/strategies/episode-pivot-strategy,Solo acciones
+S25,Shorting Strategy,Kris Verma,stocks,ohlc_intradia,C,descartada,pendiente,https://www.tradezella.com/strategies/shorting-strategy,Solo acciones small-cap
+S26,Universal Strategy,Traveling Trader,stocks|options|futures|forex|crypto,n/a,C,descartada,pendiente,https://www.tradezella.com/strategies/universal-strategy,"Marco general, muy discrecional"
+S27,Trendline Break Pocket Strategy,Ali Crooks,forex,ohlc_intradia,A,alta,pendiente,https://www.tradezella.com/strategies/trendline-break-pocket-strategy,EMA 21 + objetivo fijo 2R
+S28,Market DNA Strategy,Jay Awtani,stocks|options|futures,order_flow_l2(tape),B,baja,pendiente,https://www.tradezella.com/strategies/market-dna-strategy,Lectura de cinta
+S29,Auction Market Strategy,Fabio Valentini,futures,order_flow_l2+volume_profile,B,baja,pendiente,https://www.tradezella.com/strategies/auction-market-strategy,Balance vs desbalance; POC
+S30,Structure + OTE,Trader Mayne,futures|forex|crypto,ohlc_multi_timeframe,A,media,pendiente,https://www.tradezella.com/strategies/structure-ote,Order blocks y Fibonacci OTE
+S31,"PO3, OTE + ADR",NBB Trader,forex,ohlc_intradia,A,media,pendiente,https://www.tradezella.com/strategies/po3-ote-adr,Sesiones Londres y NY; R fijo
+S32,First Red Day,Alex Temiz,stocks|options,ohlc_diario,C,descartada,pendiente,https://www.tradezella.com/strategies/first-red-day,Solo acciones
+S33,Liquidity Strategy,Marco Trades,futures|forex|crypto,ohlc_intradia,A,media,pendiente,https://www.tradezella.com/strategies/liquidity-strategy,Barrido + ruptura de estructura + retroceso
+S34,Real Simple Strategy,Real Simple Ariel,stocks,ohlc_diario,C,descartada,pendiente,https://www.tradezella.com/strategies/real-simple-strategy,Solo acciones
+S35,Unique High RR,TG Capital,futures|forex,ohlc_intradia,A,media,pendiente,https://www.tradezella.com/strategies/unique-high-rr,EMAs apiladas + entradas por horario (Londres)
+S36,AMD Model,Tanja Trades,futures,ohlc_intradia+calendario_noticias,A,baja,pendiente,https://www.tradezella.com/strategies/amd-model,Depende de noticias: necesita calendario economico
+S37,Trendline Strategy,Tori Trades,futures|stocks|forex,ohlc_diario,A,baja,pendiente,https://www.tradezella.com/strategies/trendline-strategy,Lineas de tendencia: subjetivas de codificar
+S38,Support and Resistance,Brando Elite,options,ohlc+catalizadores,C,descartada,pendiente,https://www.tradezella.com/strategies/support-and-resistance,Solo opciones
+S39,Break & Retest,Vincent Desiano,stocks|options|futures,ohlc_multi_timeframe,A,baja,pendiente,https://www.tradezella.com/strategies/break-retest,Niveles clave: definir regla objetiva
+S40,Nexus Blast Strategy,Joshua Cutler,forex|futures,ohlc_intradia,A,alta,pendiente,https://www.tradezella.com/strategies/nexus-blast-strategy,Max/min de sesion + barrido + FVG
+S41,IFVG Trading model,Joshua Cutler,futures,ohlc_intradia,A,media,pendiente,https://www.tradezella.com/strategies/ifvg-trading-model,Barrido + FVG invertido
+S42,Buyer-Led Directional Auction,Nouman Asjad,futures|stocks,order_flow_l2,B,baja,pendiente,https://www.tradezella.com/strategies/buyer-led-directional-auction,"Volumen, delta y liquidez"
+S43,5 Stage Trading Framework,Umar Ashraf,n/a,n/a,C,descartada,pendiente,https://www.tradezella.com/strategies/5-stage-trading-framework,"Marco de desarrollo, no estrategia"
+S44,Intraday Liquidity & Volatility Model,Jade Cap,futures|forex,ohlc_intradia,A,media,pendiente,https://www.tradezella.com/strategies/intraday-liquidity-volatility-model,Sesgo diario + max/min de sesion + FVG
+S45,Auction Market Theory,Rajan Dhall,futures|stocks,volume_profile,B,baja,pendiente,https://www.tradezella.com/strategies/auction-market-theory,Areas de valor previas; primera hora
+S46,Low Volume Node,Carmine Rosato,futures,order_flow_l2+volume_profile,B,baja,pendiente,https://www.tradezella.com/strategies/low-volume-node,Heatmap y order flow
+S47,SMT Divergence + PO3,Trader Kane,futures|crypto,ohlc_intradia(ES+NQ),A,media,pendiente,https://www.tradezella.com/strategies/smt-divergence-po3,Divergencia entre dos indices correlacionados

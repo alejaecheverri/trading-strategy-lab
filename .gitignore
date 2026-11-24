@@ -1,0 +1,13 @@
+# Entornos virtuales y caché de Python
+.venv/
+__pycache__/
+
+# Credenciales (contraseñas de Snowflake, llaves de API)
+.env
+
+# Precios históricos: pesan mucho, se descargan con un script
+data/bronze/prices/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
